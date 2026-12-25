@@ -43,3 +43,11 @@ Alege telefonul și folderul de destinație, apoi **Start**. Pentru zeci de mii 
 MIT, vezi `LICENSE`. Folosește `pywin32`, `Pillow` și `pillow-heif` (acesta din urmă include biblioteci LGPL, între care libheif), fiecare cu propria licență.
 
 **Programul este oferit „ca atare", fără nicio garanție. Folosește-l pe propria răspundere și păstrează o copie a pozelor.**
+
+## ❤️ Support the Project
+
+If you find this project useful and would like to support its development, you can donate via Revolut.
+
+**[☕ Support me on Revolut](https://revolut.me/gabriemh3r)**
+
+Every contribution is greatly appreciated! ❤️
